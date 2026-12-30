@@ -4,6 +4,8 @@ resultados/
 registro/
 
 *.pdf
+!docs/*.pdf
+
 
 codigo_completo.py
 codigo_completo.txt

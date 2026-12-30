@@ -4,6 +4,8 @@ Pipeline de extracción, normalización, traducción asistida con enmascarado de
 
 > **Nota sobre datos y resguardo:** Por criterios de resguardo de la lengua originaria, este repositorio **no incluye** los datos de entrada (`datos/`), los registros de ejecución (`registro/`) ni los archivos del corpus generados (`resultados/`). Se publica el código completo reproducible, las auditorías, las pruebas de invariantes y las figuras de métricas.
 
+* 📄 **[Ver presentación del proyecto (PDF)](docs/presentacion.pdf)**
+
 ---
 
 ## Arquitectura y Orden de Ejecución del Pipeline
