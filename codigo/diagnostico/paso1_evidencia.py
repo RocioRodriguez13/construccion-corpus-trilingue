@@ -1,7 +1,7 @@
 import json
 import fase5_traduccion as f
 
-# Leemos el respaldo previo a la purga (o la cache si tuviera los datos)
+
 ruta_bak = str(f.RUTA_CACHE) + ".bak"
 cache = {}
 
