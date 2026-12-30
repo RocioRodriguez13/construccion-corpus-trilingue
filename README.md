@@ -1,10 +1,8 @@
 ﻿# Corpus Paralelo Trilingüe Kaingang–Portugués–Español
 
 **Autora:** Rocío Rodríguez  
-**Contexto:** Trabajo Final — Universidad Nacional de Hurlingham (UNaHur), 2026  
+**Contexto:** Proyecto Integrador de la Tecnicatura en Inteligencia Artificial — Universidad Nacional de Hurlingham (UNaHur), 2026  
 **Tutor:** Emiliano Churruca  
-
-> Proyecto desarrollado como Trabajo Final universitario.
 
 Pipeline de extracción, normalización, traducción asistida con enmascarado de préstamos y validación formal de calidad para construir un corpus paralelo trilingüe a partir del *Dicionário Kaingang–Português / Português–Kaingang* de Ursula Wiesemann (2011).
 
