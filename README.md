@@ -1,5 +1,11 @@
 ﻿# Corpus Paralelo Trilingüe Kaingang–Portugués–Español
 
+**Autora:** Rocío Rodríguez  
+**Contexto:** Trabajo Final — Universidad Nacional de Hurlingham (UNaHur), 2026  
+**Tutor:** Emiliano Churruca  
+
+> Proyecto desarrollado como Trabajo Final universitario.
+
 Pipeline de extracción, normalización, traducción asistida con enmascarado de préstamos y validación formal de calidad para construir un corpus paralelo trilingüe a partir del *Dicionário Kaingang–Português / Português–Kaingang* de Ursula Wiesemann (2011).
 
 > **Nota sobre datos y resguardo:** Por criterios de resguardo de la lengua originaria, este repositorio **no incluye** los datos de entrada (`datos/`), los registros de ejecución (`registro/`) ni los archivos del corpus generados (`resultados/`). Se publica el código completo reproducible, las auditorías, las pruebas de invariantes y las figuras de métricas.
@@ -17,9 +23,9 @@ Para reconstruir el corpus localmente desde la fuente hasta el archivo trilingü
 3. `codigo/fase3_entradas.py` — Estructuración de entradas y campos.
 4. `codigo/fase4_corpus.py` — Extracción de pares oracionales y glosas léxicas.
 5. `codigo/fase5_traduccion.py` — Traducción automática al español con enmascarado de préstamos (requiere `MYMEMORY_EMAIL`).
-6. `codigo/fase5_recuperacion.py` — Reconstrucción *offline* desde caché (sin llamadas a la API).
+6. `codigo/fase5_recuperacion.py` — Reconstrucción desde caché (sin llamadas a la API).
 7. `codigo/generar_tabla_reparaciones.py` — Generación de la tabla auditable de reparaciones manuales (13 entradas).
-8. `codigo/marcar_procedencia.py` — Ensamblado del corpus final de 4 columnas con trazabilidad de procedencia (`mt` vs `manual`).
+8. `codigo/marcar_procedencia.py` — Ensamblado del corpus final de 4 columnas con trazabilidad de procedencia (`traduccion automatica` vs `manual`).
 9. `codigo/verificar_fase5.py` — Comprobación formal de las 7 invariantes técnicas (`PASS`).
 10. `codigo/figuras_fase1.py`, `codigo/figura_fase3.py`, `codigo/figura_fase4.py`, `codigo/figura_fase5.py`, `codigo/figura_ejemplos_corpus.py` — Generación de figuras del informe.
 11. `codigo/m7_generar_hojas.py` y `codigo/m7_consolidar.py` — Hojas y consolidación estadística de la auditoría humana a ciegas (M7).
