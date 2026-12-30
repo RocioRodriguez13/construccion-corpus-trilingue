@@ -68,12 +68,3 @@ Para ejecutar nuevas traducciones en la Fase 5 mediante la API de MyMemory:
 
 ### Ejemplo de salida del corpus
 ![Ejemplo del corpus trilingüe](figuras/figura_ejemplo_corpus.png)
-
-### Limpieza y composición (Fases 1 y 4)
-![Normalización de nasales antes y después](figuras/figura_nasales_antes_despues.png)
-
-![Composición del corpus](figuras/figura_composicion_corpus.png)
-
-### Cobertura, control de préstamos y auditoría M7 (Fase 5)
-
-![Defectos confirmados M7](figuras/figura_5_3_categorias_error.png)
